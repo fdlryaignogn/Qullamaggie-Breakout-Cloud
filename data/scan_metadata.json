@@ -1,6 +1,6 @@
 {
   "phase": "success",
-  "last_success": "2026-12-11T12:13:41+00:00",
+  "last_success": "2026-12-12T12:28:20+00:00",
   "last_error": null,
   "last_attempt": null,
   "startup_action": "pending",
@@ -11,12 +11,12 @@
   "progress": null,
   "universe_target_size": 5925,
   "universe_target_mode": "us",
-  "as_of_date": "2026-12-10",
-  "eligible": 5684,
+  "as_of_date": "2026-12-11",
+  "eligible": 5685,
   "eligible_by_window": {
-    "1m": 5848,
-    "3m": 5812,
-    "6m": 5684
+    "1m": 5850,
+    "3m": 5814,
+    "6m": 5685
   },
   "per_window_top_count": 114,
   "per_window_top_counts": {
@@ -24,16 +24,16 @@
     "3m": 117,
     "6m": 114
   },
-  "selected": 256,
+  "selected": 258,
   "top_fraction": 0.02,
-  "excluded_incomplete_or_stale": 177,
-  "excluded_stale": 13,
+  "excluded_incomplete_or_stale": 175,
+  "excluded_stale": 10,
   "rank_definition": "rank / eligible_count per period * 100 (lower = stronger)",
   "lookbacks": "21/63/126 trading sessions; union of winners",
   "last_scan_universe_mode": "us",
   "universe_size": 5925,
-  "downloaded": 5861,
-  "download_error_count": 64,
+  "downloaded": 5860,
+  "download_error_count": 65,
   "download_error_sample": {
     "ACA": "Yahoo data unavailable: Insufficient 1-month return history",
     "ACH": "Yahoo data unavailable: Insufficient 1-month return history",
@@ -43,6 +43,7 @@
     "AFJK": "Yahoo data unavailable: Insufficient 1-month return history",
     "AHT": "Yahoo data unavailable: Insufficient 1-month return history",
     "ALDF": "Yahoo data unavailable: Insufficient 1-month return history",
+    "ALIS": "Yahoo data unavailable: Insufficient 1-month return history",
     "ASPC": "Yahoo data unavailable: Insufficient 1-month return history",
     "BKH": "Yahoo data unavailable: Insufficient 1-month return history",
     "BNT": "Yahoo data unavailable: Insufficient 1-month return history",
@@ -53,12 +54,11 @@
     "CLGN": "Yahoo data unavailable: Insufficient 1-month return history",
     "CRMT": "Yahoo data unavailable: Insufficient 1-month return history",
     "DSGR": "Yahoo data unavailable: Insufficient 1-month return history",
-    "DV": "Yahoo data unavailable: Insufficient 1-month return history",
-    "DYNC": "Yahoo data unavailable: Insufficient 1-month return history"
+    "DV": "Yahoo data unavailable: Insufficient 1-month return history"
   },
-  "coverage": 0.987,
+  "coverage": 0.9873,
   "market_coverage_pct": 98.7,
-  "completed_at": "2026-12-11T12:13:40+00:00",
+  "completed_at": "2026-12-12T12:28:19+00:00",
   "listing_info": {
     "directory_rows": {
       "nasdaq": 5625,
