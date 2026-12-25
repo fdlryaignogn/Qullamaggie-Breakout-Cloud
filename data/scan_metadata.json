@@ -1,6 +1,6 @@
 {
   "phase": "success",
-  "last_success": "2026-12-22T04:04:24+00:00",
+  "last_success": "2026-12-25T03:19:05+00:00",
   "last_error": null,
   "last_attempt": null,
   "startup_action": "pending",
@@ -11,29 +11,29 @@
   "progress": null,
   "universe_target_size": 5925,
   "universe_target_mode": "us",
-  "as_of_date": "2026-12-21",
-  "eligible": 5627,
+  "as_of_date": "2026-12-24",
+  "eligible": 5591,
   "eligible_by_window": {
-    "1m": 5775,
-    "3m": 5747,
-    "6m": 5627
+    "1m": 5733,
+    "3m": 5708,
+    "6m": 5591
   },
-  "per_window_top_count": 113,
+  "per_window_top_count": 112,
   "per_window_top_counts": {
-    "1m": 116,
+    "1m": 115,
     "3m": 115,
-    "6m": 113
+    "6m": 112
   },
-  "selected": 255,
+  "selected": 266,
   "top_fraction": 0.02,
-  "excluded_incomplete_or_stale": 212,
-  "excluded_stale": 64,
+  "excluded_incomplete_or_stale": 240,
+  "excluded_stale": 98,
   "rank_definition": "rank / eligible_count per period * 100 (lower = stronger)",
   "lookbacks": "21/63/126 trading sessions; union of winners",
   "last_scan_universe_mode": "us",
   "universe_size": 5925,
-  "downloaded": 5839,
-  "download_error_count": 86,
+  "downloaded": 5831,
+  "download_error_count": 94,
   "download_error_sample": {
     "ACA": "Yahoo data unavailable: Insufficient 1-month return history",
     "ACHV": "Yahoo data unavailable: Insufficient 1-month return history",
@@ -46,19 +46,19 @@
     "ARI": "Yahoo data unavailable: Insufficient 1-month return history",
     "ASPC": "Yahoo data unavailable: Insufficient 1-month return history",
     "AYTU": "Yahoo data unavailable: Insufficient 1-month return history",
+    "BCCQ": "Yahoo data unavailable: Insufficient 1-month return history",
+    "BEPC": "Yahoo data unavailable: Insufficient 1-month return history",
     "BIPC": "Yahoo data unavailable: Insufficient 1-month return history",
     "BKH": "Yahoo data unavailable: Insufficient 1-month return history",
     "BNT": "Yahoo data unavailable: Insufficient 1-month return history",
+    "BOLD": "Yahoo data unavailable: Insufficient 1-month return history",
     "BOW": "Yahoo data unavailable: Insufficient 1-month return history",
-    "BWMN": "Yahoo data unavailable: Insufficient 1-month return history",
-    "CBZ": "Yahoo data unavailable: Insufficient 1-month return history",
-    "CCXI": "Yahoo data unavailable: Insufficient 1-month return history",
-    "CHMI": "Yahoo data unavailable: Insufficient 1-month return history",
-    "CLGN": "Yahoo data unavailable: Insufficient 1-month return history"
+    "BRAG": "Yahoo data unavailable: Insufficient 1-month return history",
+    "BWMN": "Yahoo data unavailable: Insufficient 1-month return history"
   },
-  "coverage": 0.9747,
-  "market_coverage_pct": 97.5,
-  "completed_at": "2026-12-22T04:04:23+00:00",
+  "coverage": 0.9676,
+  "market_coverage_pct": 96.8,
+  "completed_at": "2026-12-25T03:19:04+00:00",
   "listing_info": {
     "directory_rows": {
       "nasdaq": 5625,
